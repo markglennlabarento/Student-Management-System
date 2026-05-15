@@ -125,7 +125,7 @@ public:
 		}
 		else {
 			cout << "\n Login failed! Exiting program.\n";
-			return;
+			exit(0);
 		}
 	}
 };
